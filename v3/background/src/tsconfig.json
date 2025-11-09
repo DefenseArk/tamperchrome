@@ -1,0 +1,17 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"sourceMap": true,
+		"target": "ES2018",
+		"module": "es2020",
+		"moduleResolution": "node",
+		"alwaysStrict": true,
+		"outDir": "../out"
+	},
+	"files": [
+		"background.ts",
+		"debuggee.ts",
+		"interception.ts",
+		"request.ts"
+	]
+}
